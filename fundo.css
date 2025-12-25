@@ -1,0 +1,358 @@
+/* FUNDO */
+html {
+    margin: 0;
+    min-height: 100vh;
+    background-image: url("/img/fundo-rosa.gif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* BODY */
+body {
+    margin: 0;
+    min-height: 100vh;
+    overflow-x: hidden;
+    font-family: 'Lato', sans-serif;
+    position: relative;
+}
+
+/* INFO TOPO */
+.info-topo {
+    position: absolute;
+    top: 22px;
+    left: 30px;
+
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    font-weight: 900;
+    font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+    color: #ffffff;
+
+    text-shadow:
+        0 0 6px rgba(255, 153, 171, 0.9),
+        0 0 14px rgba(0, 0, 0, 0.5);
+
+    z-index: 50;
+}
+
+/* DISCORD CÍRCULO */
+.discord-icon {
+    width: 46px;
+    height: 46px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(255, 153, 171, 0.35);
+    border-radius: 50%;
+
+    border: 2px solid #ff99ab;
+
+    box-shadow:
+        0 0 10px #ff99ab,
+        0 0 22px #ff99ab;
+
+    backdrop-filter: blur(6px);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.discord-icon img {
+    width: 60%;
+    height: 60%;
+    object-fit: contain;
+}
+
+/* HOVER */
+.discord-icon:hover {
+    transform: scale(1.1);
+    box-shadow:
+        0 0 16px #ff99ab,
+        0 0 32px #ff99ab;
+}
+
+/* TOPO */
+.topo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* TÍTULO */
+.titulo {
+    font-weight: 900;
+    font-size: clamp(2.2rem, 6vw, 3.5rem);
+    color: #ffffff;
+    text-align: center;
+    margin-top: 4vh;
+    margin-bottom: 3vh;
+    text-shadow:
+        0 0 6px rgba(255, 153, 171, 0.9),
+        0 0 14px rgba(0, 0, 0, 0.5);
+}
+
+/* CÍRCULO */
+.circulo {
+    width: 40vw;
+    height: 40vw;
+    max-width: 200px;
+    max-height: 200px;
+    min-width: 120px;
+    min-height: 120px;
+    background-color: #ff99ab;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 5vh;
+    box-shadow:
+        0 0 15px #ff99ab,
+        0 0 30px #ff99ab,
+        0 0 60px #ff99ab;
+}
+
+.circulo img {
+    width: 80%;
+    height: 80%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* CONTEÚDO */
+.conteudo {
+    width: 90%;
+    margin: 0 auto 6vh;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 3vw;
+}
+
+/* CARD */
+.card {
+    background: rgba(255, 182, 193, 0.35);
+    border-radius: 30px;
+    padding: 2.5rem;
+    border: 3px solid #ff99ab;
+    box-shadow:
+        0 0 18px #ff99ab,
+        0 0 35px #ff99ab;
+    backdrop-filter: blur(6px);
+}
+
+/* JOGOS */
+.jogos h2 {
+    text-align: center;
+    color: #ffffff;
+
+    font-weight: 900;
+    font-size: clamp(1.6rem, 3.5vw, 2.2rem);
+
+    margin-bottom: 3.5rem;
+
+    text-shadow:
+        0 0 6px rgba(255, 153, 171, 0.9),
+        0 0 14px rgba(0, 0, 0, 0.5);
+}
+
+
+.jogos-grid {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 3rem;
+    gap: 2.5rem;
+}
+
+.jogo {
+    width: 18vw;
+    height: 28vw;
+    max-width: 170px;
+    max-height: 250px;
+    min-width: 120px;
+    min-height: 180px;
+    background: rgba(0, 0, 0, 0.9);
+    border-radius: 22px;
+    box-shadow:
+        0 0 14px #ff99ab,
+        0 0 30px #ff99ab;
+}
+
+/* LATERAL */
+.lateral {
+    min-height: 420px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 900px) {
+    .conteudo {
+        grid-template-columns: 1fr;
+    }
+
+    .info-topo {
+        left: 50%;
+        transform: translateX(-50%);
+        top: 15px;
+    }
+}
+
+/* TÍTULO DO CARD LATERAL – PADRÃO */
+.lateral h2 {
+    text-align: center;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: clamp(1.4rem, 3vw, 1.8rem);
+    margin-bottom: 3.5rem;
+
+    text-shadow:
+        0 0 6px rgba(255, 153, 171, 0.9),
+        0 0 14px rgba(0, 0, 0, 0.4);
+}
+
+/* CENTRALIZA O CONTEÚDO DO CARD */
+.lateral {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* BOX DO VÍDEO */
+.video-box {
+    width: 100%;
+    max-width: 420px; /* antes 320px */
+    aspect-ratio: 16 / 9;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #000;
+    border-radius: 22px;
+
+    box-shadow:
+        0 0 14px #ff99ab,
+        0 0 30px #ff99ab;
+
+    overflow: hidden;
+}
+
+/* VIDEO */
+.video-box {
+    margin-top: 3.5rem; /* desce o vídeo */
+    width: 100%;
+    aspect-ratio: 16 / 9;
+
+    background: black;
+    border-radius: 22px;
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-shadow:
+        0 0 18px #ff99ab,
+        0 0 35px #ff99ab;
+}
+
+.video-box iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+}
+
+.jogo {
+    position: relative;
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.jogo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* mantém proporção e preenche */
+    border-radius: 22px;
+    display: block;
+}
+
+@media (max-width: 600px) {
+
+    /* CONTEÚDO */
+    .conteudo {
+        width: 92%;
+        gap: 5vh;
+    }
+
+    /* CARDS */
+    .card {
+        padding: 1.6rem;
+        border-radius: 22px;
+    }
+
+    /* TÍTULOS DOS CARDS */
+    .card h2 {
+        font-size: 1.4rem;
+        margin-bottom: 1.5rem;
+        text-align: center;
+    }
+
+    /* JOGOS */
+    .jogos-grid {
+        justify-content: center;
+        gap: 1.5rem;
+    }
+
+    .jogo {
+        width: 26vw;
+        height: 40vw;
+        max-width: 120px;
+        max-height: 180px;
+        min-width: 90px;
+        min-height: 135px;
+    }
+
+    /* VÍDEO */
+    .video-box {
+        margin-top: 2rem;
+    }
+
+    .video-box iframe {
+        width: 100%;
+        height: 52vw;
+        min-height: 180px;
+        border-radius: 18px;
+    }
+
+    /* TÍTULO PRINCIPAL */
+    .titulo {
+        font-size: 2rem;
+        margin-top: 5vh;
+    }
+
+    /* FOTO PERFIL */
+    .circulo {
+        width: 150px;
+        height: 150px;
+        margin-bottom: 4vh;
+    }
+
+    /* INFO TOPO - MOBILE */
+.info-topo {
+    position: relative;
+    top: 0;
+    left: 0;
+    transform: none;
+
+    margin-top: 1.2rem;
+    margin-bottom: 1rem;
+
+    justify-content: center;
+}
+
+}
+
